@@ -1,0 +1,69 @@
+# =========================
+# Build (Quarkus/Maven)
+# =========================
+target/
+build/
+out/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDEs
+# =========================
+
+# IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# Temp / Cache
+# =========================
+*.tmp
+*.swp
+*.swo
+
+# =========================
+# Java
+# =========================
+*.class
+
+# =========================
+# Docker
+# =========================
+
+# arquivos gerados ou locais
+docker-compose.override.yml
+
+# volumes locais (se existir)
+data/
+tmp/
+
+# =========================
+# Node (caso tenha frontend acoplado)
+# =========================
+node_modules/
