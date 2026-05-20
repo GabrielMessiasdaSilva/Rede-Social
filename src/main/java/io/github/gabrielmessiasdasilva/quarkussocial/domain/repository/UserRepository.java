@@ -1,4 +1,10 @@
 package io.github.gabrielmessiasdasilva.quarkussocial.domain.repository;
 
-public class UserRepository {
+import io.github.gabrielmessiasdasilva.quarkussocial.domain.model.User;
+import io.quarkus.hibernate.orm.panache.PanacheRepository;
+import jakarta.enterprise.context.ApplicationScoped;
+
+@ApplicationScoped
+public class UserRepository implements PanacheRepository <User> {
+
 }
